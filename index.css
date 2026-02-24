@@ -1,0 +1,52 @@
+
+
+@import "tailwindcss";
+
+:root{
+    --main-color:#5ba515;
+    --secondary-color:#f0f4f5;
+     --bg: #ffffff;
+  --text: #111827;
+  --nav: #ffffff;
+  --border: #e5e7eb;
+}
+
+.dark {
+  --bg: #0f172a;
+  --text: #f9fafb;
+  --nav: #020617;
+  --border: #1e293b;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+}
+
+.cart-card {
+  transition: 0.3s ease;
+ 
+}
+
+.cart-card:hover {
+  transform: translateY(-4px);
+}
+
+.quantity-btn {
+  width: 35px;
+  height: 35px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.quantity-btn:hover {
+  background: #16a34a;
+  color: white;
+}
+
+.quantity-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

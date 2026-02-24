@@ -1,0 +1,156 @@
+{
+    "productCategories": [ "Dried" , "Vegetables" , "Fruits","Juice" , "Uncategorized" ] ,
+    "products" : [
+        {
+        "id": 1,
+        "image": "https://i.ibb.co/VWcxVZtN/img02.jpg",
+        "category": "Dried",
+        "price": 78,
+        "title": "Sit voluptatem",
+        "discount": 5,
+        "stock": 10,
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        },
+        {
+        "id": 2,
+        "image": "https://i.ibb.co/LsLkrjs/img03.jpg" ,
+        "category": "Dried",
+        "price": 90,
+        "title": "Neque Porro Quisquamest",
+        "discount": 30,
+        "stock": 52,
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        },
+        {
+        "id": 3,
+        "image": "https://i.ibb.co/gMMKx9Tt/img04.jpg",
+        "category": "Vegetables",
+        "price": 77,
+        "title": "Neque Porro Quisquamest",
+        "discount": 8,
+        "stock": 3,
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        },
+        {
+        "id": 4,
+        "image": "https://i.ibb.co/fzTVC08H/img05.jpg",
+        "category": "Vegetables",
+        "price": 85,
+        "title": "Neque Porro Quisquamest",
+        "discount": 20,
+        "stock": 15,
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        },
+        {
+        "id": 5,
+        "image": "https://i.ibb.co/V0kvnGXP/img06.jpg",
+        "category": "Vegetables",
+        "price": 80,
+        "title": "Sit voluptatem",
+        "discount": 3,
+        "stock": 2,
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        },
+        {
+        "id": 6,
+        "image": "https://i.ibb.co/zV85K39h/img07.jpg",
+        "category": "Dried",
+        "price": 60,
+        "title": "Pellentesque aliquet",
+        "discount": 9,
+        "stock": 22,
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        },
+        {
+        "id": 7,
+        "image": "https://i.ibb.co/pByp2f7c/img08.jpg",
+        "category": "Fruits",
+        "price": 60,
+        "title": "Pellentesque aliquet",
+        "discount": 16,
+        "stock": 31,
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        },
+        {
+        "id": 8,
+        "image": "https://i.ibb.co/7dvc2Dvm/img09.jpg",
+        "category": "Fruits",
+        "price": 60,
+        "title": "Pellentesque aliquet",
+        "discount": 3,
+        "stock": 40,
+        "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Mollitia asperiores facilis animi nobis, et minus odio doloribus necessitatibus unde atque harum reiciendis ut explicabo accusamus quasi laudantium pariatur veniam? Corrupti."
+        },
+        {
+        "id": 9,
+        "title": "Sit voluptatem",
+        "price": 109,
+        "discount": 10,
+        "description": "Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday",
+        "category": "Fruits",
+        "image": "https://i.ibb.co/Psj8dpdr/img10.jpg",
+        "stock": 20
+        },
+        {
+        "id": 10,
+        "title": "Aspetur Autodit Autfugit ",
+        "price": 56,
+        "discount": 10,
+        "description": "Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight & soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.",
+        "category": "Fruits",
+        "image": "https://i.ibb.co/Ps4XqBvD/img11.jpg",
+        "stock": 30
+        },
+        {
+        "id": 11,
+        "title": "Aspetur Autodit Autfugit",
+        "price": 55,
+        "discount": 10,
+        "description": "great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.",
+        "category": "Juice",
+        "image": "https://i.ibb.co/0yhngK64/img12.jpg",
+        "stock": 20
+        },
+        {
+        "id": 12,
+        "title": "Aspetur Autodit Autfugit",
+        "price": 59,
+        "discount": 10,
+        "description": "The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.",
+        "category": "Juice",
+        "image": "https://i.ibb.co/7dLfccSz/img13.jpg",
+        "stock": 3
+        },
+        {
+        "id": 13,
+        "title": "Aliquam Quaerat Voluptem",
+        "price": 95,
+        "discount": 10,
+        "description": "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.",
+        "category": "Juice",
+        "image": "https://i.ibb.co/0RHsKQSP/img14.jpg",
+        "stock": 13
+        },
+        {
+        "id": 14,
+        "title": "Aliquam Quaerat Voluptem ",
+        "price": 68,
+        "discount": 10,
+        "description": "Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.",
+        "category": "Uncategorized",
+        "image": "https://i.ibb.co/dwj9tvTR/img15.jpg",
+        "stock": 3
+        },
+        {
+        "id": 15,
+        "title": "White Gold Plated Princess",
+        "price": 99,
+        "discount": 10,
+        "description": "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...",
+        "category": "Uncategorized",
+        "image": "https://i.ibb.co/ynL4Mppz/img16.jpg",
+        "stock": 15
+        }
+       
+    ]
+}
